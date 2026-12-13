@@ -1,0 +1,16 @@
+{
+  "name": "fortnox-readonly-gateway",
+  "version": "0.1.0",
+  "description": "Small local read-only gateway to the Fortnox API for bots",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "new-bot-key": "node scripts/new-bot-key.js"
+  }
+}

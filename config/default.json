@@ -1,0 +1,41 @@
+{
+  "host": "127.0.0.1",
+  "port": 4711,
+  "rateLimit": {
+    "perMinute": 300,
+    "windowMs": 60000
+  },
+  "tokenSkewMs": 300000,
+  "auditPath": "logs/read-audit.jsonl",
+  "secretsDir": ".secrets",
+  "fortnox": {
+    "apiBase": "https://api.fortnox.se",
+    "tokenUrl": "https://apps.fortnox.se/oauth-v1/token",
+    "authorizeUrl": "https://apps.fortnox.se/oauth-v1/auth",
+    "scopes": "companyinformation supplierinvoice supplier payment bookkeeping connectfile archive"
+  },
+  "companies": [
+    {
+      "id": "wd-clinic",
+      "name": "WD Clinic AB",
+      "tenantId": null,
+      "mode": "authorization_code",
+      "scopes": "companyinformation supplierinvoice supplier payment bookkeeping connectfile archive"
+    },
+    {
+      "id": "west-estetik",
+      "name": "West Estetik AB",
+      "tenantId": null,
+      "mode": "authorization_code",
+      "scopes": "companyinformation supplierinvoice supplier payment bookkeeping connectfile archive"
+    },
+    {
+      "id": "at-vision",
+      "name": "A.T Vision Holdings AB",
+      "tenantId": null,
+      "mode": "authorization_code",
+      "scopes": "companyinformation supplierinvoice supplier payment bookkeeping connectfile archive"
+    }
+  ],
+  "bots": []
+}
